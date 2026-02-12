@@ -9,7 +9,7 @@ import (
 
 func init() {
 	// This prints the moment the package is imported by someone else
-	fmt.Printf("[WEATHER PACKAGE] Author: MY-NAME | Loaded at: %s\n", time.Now().Format("15:04:05"))
+	fmt.Printf("[WEATHER PACKAGE] Author: Umaima | Loaded at: %s\n", time.Now().Format("15:04:05"))
 }
 
 // WeatherResponse matches the structure of the Open-Meteo API
